@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Deepti-tech/DSA/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Deepti-tech/DSA/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/Deepti-tech/DSA/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/Deepti-tech/DSA/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Deepti-tech/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Deepti-tech/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Deepti-tech/DSA/tree/master/0119-pascals-triangle-ii) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Deepti-tech/DSA/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/Deepti-tech/DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Deepti-tech/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Deepti-tech/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Deepti-tech/DSA/tree/master/0119-pascals-triangle-ii) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Deepti-tech/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Deepti-tech/DSA/tree/master/0169-majority-element) |
 ## Counting
 |  |
