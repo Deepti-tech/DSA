@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Deepti-tech/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Deepti-tech/DSA/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/Deepti-tech/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Deepti-tech/DSA/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Deepti-tech/DSA/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/Deepti-tech/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/Deepti-tech/DSA/tree/master/0713-subarray-product-less-than-k) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Deepti-tech/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Deepti-tech/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Deepti-tech/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Deepti-tech/DSA/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Deepti-tech/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/Deepti-tech/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0740-delete-and-earn](https://github.com/Deepti-tech/DSA/tree/master/0740-delete-and-earn) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Deepti-tech/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Deepti-tech/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Deepti-tech/DSA/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/Deepti-tech/DSA/tree/master/0229-majority-element-ii) |
 | [1200-minimum-absolute-difference](https://github.com/Deepti-tech/DSA/tree/master/1200-minimum-absolute-difference) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Deepti-tech/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Deepti-tech/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -280,8 +283,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Deepti-tech/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Deepti-tech/DSA/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Deepti-tech/DSA/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Deepti-tech/DSA/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
