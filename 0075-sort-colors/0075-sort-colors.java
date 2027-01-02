@@ -1,16 +1,20 @@
 class Solution {
     public void sortColors(int[] nums) {
-        int[] freq = new int[3];
+        int low=0, mid=0, high=nums.length-1;
 
-        for(int num : nums){
-            freq[num]++;
-        }
-        int j=0;
-        for(int i=0; i<=2; i++){
-            int frqncy = freq[i];
-            while(frqncy > 0){
-                nums[j++] = i;
-                frqncy--;
+        while(mid<=high){
+            if(nums[mid] == 0){
+                int temp = nums[mid];
+                nums[mid] = nums[low];
+                nums[low] = temp;
+                low++; mid++;
+            }else if(nums[mid] == 1){
+                mid++;
+            }else{
+                int temp = nums[mid];
+                nums[mid] = nums[high];
+                nums[high] = temp;
+                high--;
             }
         }
     }
